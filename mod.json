@@ -1,0 +1,1086 @@
+{
+  "schema": 1,
+  "id": "zelda-oot-3ds",
+  "title": "Ocarina of Time 3D Online",
+  "loopback": true,
+  "brand": "ZELDA OOT",
+  "playerLabel": { "en": "Link", "fr": "Link" },
+  "version": "1.0.0",
+  "titleId": "0004000000033600",
+  "gameVersion": "EU",
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "tabs": [
+    {
+      "id": "comfort",
+      "label": {
+        "en": "Comfort",
+        "fr": "Confort"
+      },
+      "icon": "sliders",
+      "controls": [
+        {
+          "kind": "section",
+          "id": "draw_distance",
+          "label": {
+            "en": "Draw distance",
+            "fr": "Distance d’affichage"
+          },
+          "controls": [
+            {
+              "kind": "slider",
+              "id": "comfort.draw_distance",
+              "label": {
+                "en": "Draw distance",
+                "fr": "Distance d’affichage"
+              },
+              "key": "comfort.draw_distance",
+              "valueType": "float",
+              "default": 1,
+              "min": 1,
+              "max": 5,
+              "step": 0.01,
+              "format": "%.2f ×",
+              "reset": true
+            }
+          ]
+        },
+        {
+          "kind": "section",
+          "id": "movement",
+          "label": {
+            "en": "Movement",
+            "fr": "Déplacement"
+          },
+          "controls": [
+            {
+              "kind": "switch",
+              "id": "comfort.sprint",
+              "label": {
+                "en": "Enable sprinting with A",
+                "fr": "Activer la course avec A"
+              },
+              "key": "comfort.sprint",
+              "valueType": "bool",
+              "default": true
+            }
+          ]
+        },
+        {
+          "kind": "section",
+          "id": "item_buttons",
+          "label": {
+            "en": "Controls",
+            "fr": "Commandes"
+          },
+          "controls": [
+            {
+              "kind": "switch",
+              "id": "comfort.item_buttons",
+              "label": {
+                "en": "ZL and ZR for I and II",
+                "fr": "ZL et ZR pour I et II"
+              },
+              "description": {
+                "en": "ZL uses the item on I and ZR the one on II, as with the touch screen.",
+                "fr": "ZL utilise l’objet de I et ZR celui de II, comme l’écran tactile."
+              },
+              "key": "comfort.item_buttons",
+              "valueType": "bool",
+              "default": true
+            }
+          ]
+        },
+        {
+          "kind": "section",
+          "id": "free_camera",
+          "label": {
+            "en": "Camera",
+            "fr": "Caméra"
+          },
+          "controls": [
+            {
+              "kind": "switch",
+              "id": "camera.enabled",
+              "label": {
+                "en": "Enable Free Cam",
+                "fr": "Activer Free Cam"
+              },
+              "key": "camera.enabled",
+              "valueType": "bool",
+              "default": true
+            },
+            {
+              "kind": "switch",
+              "id": "camera.invert_x",
+              "label": {
+                "en": "Invert horizontal axis",
+                "fr": "Inverser l’axe horizontal"
+              },
+              "key": "camera.invert_x",
+              "valueType": "bool",
+              "default": false
+            },
+            {
+              "kind": "switch",
+              "id": "camera.invert_y",
+              "label": {
+                "en": "Invert vertical axis",
+                "fr": "Inverser l’axe vertical"
+              },
+              "key": "camera.invert_y",
+              "valueType": "bool",
+              "default": false
+            },
+            {
+              "kind": "select",
+              "id": "sensitivity",
+              "label": {
+                "en": "SENSITIVITY",
+                "fr": "SENSIBILITÉ"
+              },
+              "key": "camera.sensitivity",
+              "valueType": "enum",
+              "default": 4,
+              "options": [
+                {
+                  "value": 1,
+                  "label": {
+                    "en": "1 — very slow",
+                    "fr": "1 — très lente"
+                  }
+                },
+                {
+                  "value": 2,
+                  "label": {
+                    "en": "2",
+                    "fr": "2"
+                  }
+                },
+                {
+                  "value": 3,
+                  "label": {
+                    "en": "3",
+                    "fr": "3"
+                  }
+                },
+                {
+                  "value": 4,
+                  "label": {
+                    "en": "4 — normal",
+                    "fr": "4 — normale"
+                  }
+                },
+                {
+                  "value": 5,
+                  "label": {
+                    "en": "5",
+                    "fr": "5"
+                  }
+                },
+                {
+                  "value": 6,
+                  "label": {
+                    "en": "6",
+                    "fr": "6"
+                  }
+                },
+                {
+                  "value": 7,
+                  "label": {
+                    "en": "7 — very fast",
+                    "fr": "7 — très rapide"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sync",
+      "label": {
+        "en": "Synchronization",
+        "fr": "Synchronisation"
+      },
+      "icon": "sync",
+      "controls": [
+        {
+          "kind": "tabs",
+          "id": "sync_pages",
+          "label": {
+            "en": "Synchronization",
+            "fr": "Synchronisation"
+          },
+          "pages": [
+            {
+              "id": "general",
+              "label": {
+                "en": "General",
+                "fr": "Général"
+              },
+              "controls": [
+                {
+                  "kind": "section",
+                  "id": "player_names",
+                  "label": {
+                    "en": "Player names",
+                    "fr": "Noms des joueurs"
+                  },
+                  "controls": [
+                    {
+                      "kind": "switch",
+                      "id": "names.enabled",
+                      "label": {
+                        "en": "Show names above players",
+                        "fr": "Afficher les pseudos"
+                      },
+                      "key": "names.enabled",
+                      "valueType": "bool",
+                      "default": true
+                    },
+                    {
+                      "kind": "slider",
+                      "id": "names.scale",
+                      "label": {
+                        "en": "Player name text size",
+                        "fr": "Taille du texte des pseudos"
+                      },
+                      "key": "names.scale",
+                      "valueType": "float",
+                      "default": 1,
+                      "min": 0.5,
+                      "max": 3,
+                      "step": 0.01,
+                      "format": "%.2f ×"
+                    }
+                  ]
+                },
+                {
+                  "kind": "section",
+                  "id": "time",
+                  "label": {
+                    "en": "Day/night cycle",
+                    "fr": "Cycle jour / nuit"
+                  },
+                  "controls": [
+                    {
+                      "kind": "switch",
+                      "id": "sync.time",
+                      "label": {
+                        "en": "Synchronize the day/night cycle",
+                        "fr": "Synchroniser le cycle jour / nuit"
+                      },
+                      "key": "sync.time",
+                      "valueType": "bool",
+                      "default": true
+                    }
+                  ]
+                },
+                {
+                  "kind": "section",
+                  "id": "ocarina",
+                  "label": {
+                    "en": "Ocarina effects",
+                    "fr": "Effets de l’ocarina"
+                  },
+                  "controls": [
+                    {
+                      "kind": "switch",
+                      "id": "sync.songs",
+                      "label": {
+                        "en": "Synchronize ocarina effects",
+                        "fr": "Synchroniser les effets de l’ocarina"
+                      },
+                      "key": "sync.songs",
+                      "valueType": "bool",
+                      "default": true
+                    },
+                    {
+                      "kind": "checklist",
+                      "id": "primary_songs",
+                      "label": {
+                        "en": "Warp songs",
+                        "fr": "Chants de téléportation"
+                      },
+                      "options": [
+                        {
+                          "key": "song.minuet",
+                          "label": {
+                            "en": "Minuet of Forest",
+                            "fr": "Menuet des Bois"
+                          },
+                          "value": 0,
+                          "default": true
+                        },
+                        {
+                          "key": "song.bolero",
+                          "label": {
+                            "en": "Bolero of Fire",
+                            "fr": "Bolero du Feu"
+                          },
+                          "value": 1,
+                          "default": true
+                        },
+                        {
+                          "key": "song.serenade",
+                          "label": {
+                            "en": "Serenade of Water",
+                            "fr": "Serenade de l'Eau"
+                          },
+                          "value": 2,
+                          "default": true
+                        },
+                        {
+                          "key": "song.requiem",
+                          "label": {
+                            "en": "Requiem of Spirit",
+                            "fr": "Requiem des Esprits"
+                          },
+                          "value": 3,
+                          "default": true
+                        },
+                        {
+                          "key": "song.nocturne",
+                          "label": {
+                            "en": "Nocturne of Shadow",
+                            "fr": "Nocturne de l'Ombre"
+                          },
+                          "value": 4,
+                          "default": true
+                        },
+                        {
+                          "key": "song.prelude",
+                          "label": {
+                            "en": "Prelude of Light",
+                            "fr": "Prelude de la Lumiere"
+                          },
+                          "value": 5,
+                          "default": true
+                        }
+                      ],
+                      "columns": 2
+                    },
+                    {
+                      "kind": "checklist",
+                      "id": "other_songs",
+                      "label": {
+                        "en": "Other songs",
+                        "fr": "Autres chants"
+                      },
+                      "options": [
+                        {
+                          "key": "song.saria",
+                          "label": {
+                            "en": "Saria’s Song",
+                            "fr": "Chant de Saria"
+                          },
+                          "value": 6,
+                          "default": false
+                        },
+                        {
+                          "key": "song.epona",
+                          "label": {
+                            "en": "Epona’s Song",
+                            "fr": "Chant d'Epona"
+                          },
+                          "value": 7,
+                          "default": false
+                        },
+                        {
+                          "key": "song.lullaby",
+                          "label": {
+                            "en": "Zelda’s Lullaby",
+                            "fr": "Berceuse de Zelda"
+                          },
+                          "value": 8,
+                          "default": true
+                        },
+                        {
+                          "key": "song.sun",
+                          "label": {
+                            "en": "Sun’s Song",
+                            "fr": "Chant du Soleil"
+                          },
+                          "value": 9,
+                          "default": true
+                        },
+                        {
+                          "key": "song.time",
+                          "label": {
+                            "en": "Song of Time",
+                            "fr": "Chant du Temps"
+                          },
+                          "value": 10,
+                          "default": true
+                        },
+                        {
+                          "key": "song.storms",
+                          "label": {
+                            "en": "Song of Storms",
+                            "fr": "Chant des Tempetes"
+                          },
+                          "value": 11,
+                          "default": true
+                        },
+                        {
+                          "key": "song.scarecrow",
+                          "label": {
+                            "en": "Scarecrow’s Song",
+                            "fr": "Chant de l'Epouvantail"
+                          },
+                          "value": 12,
+                          "default": false
+                        }
+                      ],
+                      "columns": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "enemies",
+              "label": {
+                "en": "Enemies & bosses",
+                "fr": "Ennemis & boss"
+              },
+              "controls": [
+                {
+                  "kind": "switch",
+                  "id": "sync.enemies",
+                  "label": {
+                    "en": "Synchronize enemy health",
+                    "fr": "Synchroniser la vie des ennemis"
+                  },
+                  "key": "sync.enemies",
+                  "valueType": "bool",
+                  "default": true
+                },
+                {
+                  "kind": "checklist",
+                  "id": "enemy_families",
+                  "label": {
+                    "en": "Enemies",
+                    "fr": "Ennemis"
+                  },
+                  "options": [
+                    {
+                      "key": "enemy.stalfos",
+                      "label": {
+                        "en": "Stalfos (armored skeletons)",
+                        "fr": "Stalfos (squelettes en armure)"
+                      },
+                      "value": 0,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.poe",
+                      "label": {
+                        "en": "Poe (lantern ghosts)",
+                        "fr": "Poe (fantomes a lanterne)"
+                      },
+                      "value": 1,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.octorok",
+                      "label": {
+                        "en": "Octorok (rock-spitting octopuses)",
+                        "fr": "Octorok (poulpes cracheurs de pierres)"
+                      },
+                      "value": 2,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.wallmaster",
+                      "label": {
+                        "en": "Wallmaster (ceiling hands)",
+                        "fr": "Wallmaster (mains tombant du plafond)"
+                      },
+                      "value": 3,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.dodongo",
+                      "label": {
+                        "en": "Dodongo (fire-breathing lizards)",
+                        "fr": "Dodongo (lezards cracheurs de feu)"
+                      },
+                      "value": 4,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.keese",
+                      "label": {
+                        "en": "Keese (bats)",
+                        "fr": "Keese (chauves-souris)"
+                      },
+                      "value": 5,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.tektite",
+                      "label": {
+                        "en": "Tektite (four-legged jumpers)",
+                        "fr": "Tektite (creatures sauteuses a quatre pattes)"
+                      },
+                      "value": 6,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.leever",
+                      "label": {
+                        "en": "Leever (sand-burrowing creatures)",
+                        "fr": "Leever (creatures surgissant du sable)"
+                      },
+                      "value": 7,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.peahat",
+                      "label": {
+                        "en": "Peahat (flying rotor plants)",
+                        "fr": "Peahat (plantes volantes a pales)"
+                      },
+                      "value": 8,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.lizalfos",
+                      "label": {
+                        "en": "Lizalfos / Dinolfos (lizard warriors)",
+                        "fr": "Lizalfos / Dinolfos (guerriers lezards)"
+                      },
+                      "value": 9,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.gohma_larva",
+                      "label": {
+                        "en": "Gohma Larvae (small one-eyed creatures)",
+                        "fr": "Larves de Gohma (petites creatures a oeil unique)"
+                      },
+                      "value": 10,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.shabom",
+                      "label": {
+                        "en": "Shabom (floating bubbles)",
+                        "fr": "Shabom (bulles flottantes)"
+                      },
+                      "value": 11,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.baby_dodongo",
+                      "label": {
+                        "en": "Baby Dodongo (small explosive lizards)",
+                        "fr": "Dodongo junior (petits lezards explosifs)"
+                      },
+                      "value": 12,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.biri",
+                      "label": {
+                        "en": "Biri (small electric jellyfish)",
+                        "fr": "Biri (petites meduses electriques)"
+                      },
+                      "value": 13,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.tailpasaran",
+                      "label": {
+                        "en": "Tailpasaran (segmented electric worms)",
+                        "fr": "Tailpasaran (vers electriques segmentes)"
+                      },
+                      "value": 14,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.skulltula",
+                      "label": {
+                        "en": "Skulltula (large hanging spiders)",
+                        "fr": "Skulltula (grosses araignees suspendues)"
+                      },
+                      "value": 15,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.torch_slug",
+                      "label": {
+                        "en": "Torch Slug (burning slugs)",
+                        "fr": "Limace de feu (limaces rampantes enflammees)"
+                      },
+                      "value": 16,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.stinger_floor",
+                      "label": {
+                        "en": "Stinger (ground-burrowing rays)",
+                        "fr": "Stinger (raies surgissant du sol)"
+                      },
+                      "value": 17,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.moblin",
+                      "label": {
+                        "en": "Moblin (large spear or club guards)",
+                        "fr": "Moblin (grands gardes a lance ou massue)"
+                      },
+                      "value": 18,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.armos",
+                      "label": {
+                        "en": "Armos (animated stone statues)",
+                        "fr": "Armos (statues de pierre animees)"
+                      },
+                      "value": 19,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.deku_baba",
+                      "label": {
+                        "en": "Deku Baba (carnivorous plants)",
+                        "fr": "Deku Baba (plantes carnivores)"
+                      },
+                      "value": 20,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.mad_scrub",
+                      "label": {
+                        "en": "Mad Scrub (nut-spitting plants)",
+                        "fr": "Peste Mojo agressive (vegetaux cracheurs de noix)"
+                      },
+                      "value": 21,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.bari",
+                      "label": {
+                        "en": "Bari (large electric jellyfish)",
+                        "fr": "Bari (grosses meduses electriques)"
+                      },
+                      "value": 22,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.bubble",
+                      "label": {
+                        "en": "Bubble (flying skulls)",
+                        "fr": "Bubble (cranes volants)"
+                      },
+                      "value": 23,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.beamos",
+                      "label": {
+                        "en": "Beamos (laser turrets)",
+                        "fr": "Beamos (tourelles a rayon laser)"
+                      },
+                      "value": 24,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.floormaster",
+                      "label": {
+                        "en": "Floormaster (crawling hands)",
+                        "fr": "Floormaster (mains rampantes)"
+                      },
+                      "value": 25,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.redead",
+                      "label": {
+                        "en": "ReDead / Gibdo (undead and mummies)",
+                        "fr": "Redead / Gibdo (morts-vivants et momies)"
+                      },
+                      "value": 26,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.skullwalltula",
+                      "label": {
+                        "en": "Skullwalltula (non-golden wall spiders)",
+                        "fr": "Skullwalltula (araignees murales non dorees)"
+                      },
+                      "value": 28,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.shell_blade",
+                      "label": {
+                        "en": "Shell Blade (razor-toothed clams)",
+                        "fr": "Coquillage tranchant (coquillages aux machoires dentees)"
+                      },
+                      "value": 31,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.withered_baba",
+                      "label": {
+                        "en": "Withered Deku Baba (withered carnivorous plants)",
+                        "fr": "Deku Baba dessechee (plantes carnivores fletries)"
+                      },
+                      "value": 33,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.like_like",
+                      "label": {
+                        "en": "Like Like (equipment-swallowing creatures)",
+                        "fr": "Like Like (tubes vivants avalant l'equipement)"
+                      },
+                      "value": 34,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.anubis",
+                      "label": {
+                        "en": "Anubis (floating jackal-headed creatures)",
+                        "fr": "Anubis (creatures flottantes a tete de chacal)"
+                      },
+                      "value": 35,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.spike",
+                      "label": {
+                        "en": "Spike (spiked balls)",
+                        "fr": "Spike (boules herissees de pointes)"
+                      },
+                      "value": 36,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.freezard",
+                      "label": {
+                        "en": "Freezard (ice creatures with freezing breath)",
+                        "fr": "Freezard (creatures de glace au souffle givrant)"
+                      },
+                      "value": 38,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.field_poe",
+                      "label": {
+                        "en": "Field Poe (lantern ghosts in Hyrule Field)",
+                        "fr": "Poe de la plaine (fantomes a lanterne de la plaine)"
+                      },
+                      "value": 39,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.stinger_water",
+                      "label": {
+                        "en": "Stinger (aquatic rays)",
+                        "fr": "Stinger (raies aquatiques)"
+                      },
+                      "value": 40,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.gerudo_fighter",
+                      "label": {
+                        "en": "Gerudo Fighter (dual-sword warriors)",
+                        "fr": "Guerriere Gerudo (combattantes aux deux sabres)"
+                      },
+                      "value": 41,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.wolfos",
+                      "label": {
+                        "en": "Wolfos (wolves)",
+                        "fr": "Wolfos (loups)"
+                      },
+                      "value": 42,
+                      "default": true
+                    },
+                    {
+                      "key": "enemy.stalchild",
+                      "label": {
+                        "en": "Stalchild (small skeletons)",
+                        "fr": "Stalchild (petits squelettes)"
+                      },
+                      "value": 43,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.guay",
+                      "label": {
+                        "en": "Guay (crows)",
+                        "fr": "Guay (corbeaux)"
+                      },
+                      "value": 44,
+                      "default": true
+                    }
+                  ],
+                  "columns": 2,
+                  "searchable": true
+                },
+                {
+                  "kind": "checklist",
+                  "id": "boss_families",
+                  "label": {
+                    "en": "Bosses",
+                    "fr": "Boss"
+                  },
+                  "options": [
+                    {
+                      "key": "enemy.king_dodongo",
+                      "label": {
+                        "en": "King Dodongo (giant fire-breathing lizard)",
+                        "fr": "King Dodongo (lezard geant cracheur de feu)"
+                      },
+                      "value": 45,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.gohma",
+                      "label": {
+                        "en": "Gohma (giant one-eyed spider)",
+                        "fr": "Gohma (araignee geante a oeil unique)"
+                      },
+                      "value": 46,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.phantom_ganon",
+                      "label": {
+                        "en": "Phantom Ganon (Forest Temple spectral rider)",
+                        "fr": "Ganon spectral (cavalier spectral du Temple de la Foret)"
+                      },
+                      "value": 47,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.barinade",
+                      "label": {
+                        "en": "Barinade (giant jellyfish inside Jabu-Jabu)",
+                        "fr": "Barinade (meduse geante du ventre de Jabu-Jabu)"
+                      },
+                      "value": 48,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.volvagia",
+                      "label": {
+                        "en": "Volvagia (Fire Temple dragon)",
+                        "fr": "Volvagia (dragon de feu du Temple du Feu)"
+                      },
+                      "value": 49,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.morpha",
+                      "label": {
+                        "en": "Morpha (Water Temple aquatic nucleus)",
+                        "fr": "Morpha (noyau aquatique du Temple de l'Eau)"
+                      },
+                      "value": 50,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.bongo_bongo",
+                      "label": {
+                        "en": "Bongo Bongo (giant two-handed spirit)",
+                        "fr": "Bongo Bongo (esprit geant aux deux mains)"
+                      },
+                      "value": 51,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.twinrova",
+                      "label": {
+                        "en": "Twinrova (ice and fire witches)",
+                        "fr": "Twinrova (sorcieres de glace et de feu)"
+                      },
+                      "value": 52,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.ganondorf",
+                      "label": {
+                        "en": "Ganondorf (Gerudo king in his tower)",
+                        "fr": "Ganondorf (roi Gerudo dans sa tour)"
+                      },
+                      "value": 53,
+                      "default": false
+                    },
+                    {
+                      "key": "enemy.ganon",
+                      "label": {
+                        "en": "Ganon (final battle beast form)",
+                        "fr": "Ganon (forme bestiale du combat final)"
+                      },
+                      "value": 54,
+                      "default": false
+                    }
+                  ],
+                  "columns": 2,
+                  "searchable": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "diagnosticControls": [
+    {
+      "kind": "readout",
+      "id": "diagnostic.game_compatible",
+      "key": "diagnostic.game_compatible",
+      "valueType": "bool",
+      "label": {
+        "en": "OOT 3D Europe 1.0 verified",
+        "fr": "OOT 3D Europe 1.0 vérifiée"
+      }
+    },
+    {
+      "kind": "readout",
+      "id": "diagnostic.scene_id",
+      "key": "diagnostic.scene_id",
+      "valueType": "int",
+      "label": {
+        "en": "Scene ID",
+        "fr": "ID de scène"
+      }
+    },
+    {
+      "kind": "readout",
+      "id": "diagnostic.child",
+      "key": "diagnostic.child",
+      "valueType": "bool",
+      "label": {
+        "en": "Child Link",
+        "fr": "Link enfant"
+      }
+    },
+    {
+      "kind": "readout",
+      "id": "diagnostic.bones",
+      "key": "diagnostic.bones",
+      "valueType": "int",
+      "label": {
+        "en": "Skeleton bones",
+        "fr": "Os du squelette"
+      }
+    },
+    {
+      "kind": "readout",
+      "id": "diagnostic.position_x",
+      "key": "diagnostic.position_x",
+      "valueType": "float",
+      "label": {
+        "en": "Position X",
+        "fr": "Position X"
+      }
+    },
+    {
+      "kind": "readout",
+      "id": "diagnostic.position_y",
+      "key": "diagnostic.position_y",
+      "valueType": "float",
+      "label": {
+        "en": "Position Y",
+        "fr": "Position Y"
+      }
+    },
+    {
+      "kind": "readout",
+      "id": "diagnostic.position_z",
+      "key": "diagnostic.position_z",
+      "valueType": "float",
+      "label": {
+        "en": "Position Z",
+        "fr": "Position Z"
+      }
+    },
+    {
+      "kind": "readout",
+      "id": "diagnostic.heartbeat",
+      "key": "diagnostic.heartbeat",
+      "valueType": "int",
+      "label": {
+        "en": "Game heartbeat",
+        "fr": "Heartbeat du jeu"
+      }
+    },
+    {
+      "kind": "readout",
+      "id": "diagnostic.clock_gameplay",
+      "key": "diagnostic.clock_gameplay",
+      "valueType": "bool",
+      "label": {
+        "en": "Game clock available for synchronization",
+        "fr": "Horloge synchronisable"
+      }
+    },
+    {
+      "kind": "readout",
+      "id": "diagnostic.clock_corrections",
+      "key": "diagnostic.clock_corrections",
+      "valueType": "int",
+      "label": {
+        "en": "Clock corrections",
+        "fr": "Corrections de l’horloge"
+      }
+    },
+    {
+      "kind": "readout",
+      "id": "diagnostic.songs_applied",
+      "key": "diagnostic.songs_applied",
+      "valueType": "int",
+      "label": {
+        "en": "Ocarina effects applied",
+        "fr": "Effets d’ocarina appliqués"
+      }
+    },
+    {
+      "kind": "readout",
+      "id": "diagnostic.songs_ignored",
+      "key": "diagnostic.songs_ignored",
+      "valueType": "int",
+      "label": {
+        "en": "Ocarina effects ignored",
+        "fr": "Effets d’ocarina ignorés"
+      }
+    },
+    {
+      "kind": "readout",
+      "id": "diagnostic.camera_active",
+      "key": "diagnostic.camera_active",
+      "valueType": "bool",
+      "label": {
+        "en": "Free Cam active",
+        "fr": "Caméra libre active"
+      }
+    },
+    {
+      "kind": "readout",
+      "id": "diagnostic.camera_result",
+      "key": "diagnostic.camera_result",
+      "valueType": "int",
+      "label": {
+        "en": "C-stick status code",
+        "fr": "Code d’état du C-stick"
+      }
+    }
+  ]
+}
